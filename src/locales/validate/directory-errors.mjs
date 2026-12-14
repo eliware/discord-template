@@ -1,10 +1,12 @@
-import { validateLocaleCatalogs } from "./catalogs.mjs";
-import { validateLocaleInventory } from "./inventory.mjs";
+import validateLocaleCatalogs from "./catalogs.mjs";
+import validateLocaleInventory from "./inventory.mjs";
 
-export function validateLocaleDirectoryErrors(files, loaded) {
+function validateLocaleDirectoryErrors(files, loaded) {
   return [
     ...validateLocaleInventory(files),
     ...loaded.errors,
     ...validateLocaleCatalogs(loaded.catalogs),
   ];
 }
+
+export default validateLocaleDirectoryErrors;

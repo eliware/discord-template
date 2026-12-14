@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { isValidCommandDescription } from "../../../../src/commands/validate/command/description.mjs";
+import isValidCommandDescription from "../../../../src/commands/validate/command/description.mjs";
 
 test.each([
   ["Help", true],

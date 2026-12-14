@@ -1,4 +1,4 @@
-export function parseMessageKeyArguments(argumentsList) {
+function parseMessageKeyArguments(argumentsList) {
   const [key, ...messageParts] = argumentsList;
   const message = messageParts.join(" ");
   if (!key || !message) {
@@ -6,3 +6,5 @@ export function parseMessageKeyArguments(argumentsList) {
   }
   return { key, message };
 }
+
+export default parseMessageKeyArguments;

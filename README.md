@@ -2,7 +2,7 @@
 
 ## @eliware/discord-template [![License](https://img.shields.io/github/license/eliware/discord-template)](https://github.com/eliware/discord-template/blob/main/LICENSE) [![CI](https://github.com/eliware/discord-template/actions/workflows/ci.yaml/badge.svg)](https://github.com/eliware/discord-template/actions/workflows/ci.yaml)
 
-A modern Discord app built with Node.js, based on the eliware/discord foundation.
+Discord application template built on Eliware's Discord framework, with a help command, localization, and health endpoints.
 
 ## Table of Contents
 
@@ -15,7 +15,6 @@ A modern Discord app built with Node.js, based on the eliware/discord foundation
 - [Troubleshooting](#troubleshooting)
 - [Security](#security)
 - [Configuration](#configuration)
-- [Operations](#operations)
 - [Commands](#commands)
 - [Events](#events)
 - [Intents and permissions](#intents-and-permissions)
@@ -58,10 +57,6 @@ Keep credentials, private data, and runtime state out of Git.
 ## Configuration
 
 Read the [configuration reference](docs/README.md#configuration).
-
-## Operations
-
-Run `npm start` to start Discord and the HTTP server on port 1030. Read the [health endpoint guide](docs/README.md#health-endpoints) and [container guidance](docs/README.md#container-image).
 
 ## Commands
 

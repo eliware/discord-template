@@ -1,6 +1,6 @@
 import { jest, expect, test } from "@jest/globals";
 import { basename } from "node:path";
-import { addMessageKey } from "../../src/locales/add-message-key.mjs";
+import addMessageKey from "../../src/locales/add-message-key.mjs";
 
 function createFileSystem(catalogs) {
   return {

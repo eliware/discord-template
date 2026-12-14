@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { isStringCatalog } from "../../../../src/locales/validate/catalog/shape.mjs";
+import isStringCatalog from "../../../../src/locales/validate/catalog/shape.mjs";
 
 test("accepts string catalogs", () => {
   expect(isStringCatalog({ help: "Help" })).toBe(true);

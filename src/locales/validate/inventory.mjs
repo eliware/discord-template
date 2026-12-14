@@ -1,6 +1,6 @@
-import { supportedLocales } from "../supported-locales.mjs";
+import supportedLocales from "../supported-locales.mjs";
 
-export function validateLocaleInventory(files) {
+function validateLocaleInventory(files) {
   const locales = files.map((file) => file.slice(0, -5));
   const errors = [];
   for (const locale of supportedLocales) {
@@ -11,3 +11,5 @@ export function validateLocaleInventory(files) {
   }
   return errors;
 }
+
+export default validateLocaleInventory;

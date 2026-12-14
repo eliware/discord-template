@@ -1,5 +1,5 @@
 import { expect, jest, test } from "@jest/globals";
-import { startDiscordApplication } from "../src/application.mjs";
+import startDiscordApplication from "../src/application.mjs";
 
 function createDependencies(overrides = {}) {
   const order = [];

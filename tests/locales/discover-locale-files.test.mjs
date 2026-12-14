@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { discoverLocaleFiles } from "../../src/locales/discover-locale-files.mjs";
+import discoverLocaleFiles from "../../src/locales/discover-locale-files.mjs";
 import { createDirectoryReader } from "../../test-fixtures/filesystem/directory-reader.mjs";
 
 test("lists JSON catalog files", () => {

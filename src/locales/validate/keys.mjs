@@ -1,6 +1,6 @@
-import { isStringCatalog } from "./catalog/shape.mjs";
+import isStringCatalog from "./catalog/shape.mjs";
 
-export function validateLocaleKeys(catalogs) {
+function validateLocaleKeys(catalogs) {
   const englishCatalog = catalogs.find(({ locale }) => locale === "en-US");
   const english = isStringCatalog(englishCatalog?.values) ? englishCatalog.values : undefined;
   const errors = [];
@@ -16,3 +16,5 @@ export function validateLocaleKeys(catalogs) {
   }
   return errors;
 }
+
+export default validateLocaleKeys;

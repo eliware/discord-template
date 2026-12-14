@@ -8,11 +8,7 @@ function respond(response, status, body) {
   response.end(JSON.stringify({ status: body }));
 }
 
-export function createHealthServer({
-  host = "0.0.0.0",
-  port = 1030,
-  serverFactory = createServer,
-} = {}) {
+function createHealthServer({ host = "0.0.0.0", port = 1030, serverFactory = createServer } = {}) {
   let ready = false;
   let closePromise;
   const server = serverFactory((request, response) => {
@@ -70,3 +66,5 @@ export function createHealthServer({
     address: () => server.address(),
   };
 }
+
+export default createHealthServer;

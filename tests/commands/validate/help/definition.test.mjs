@@ -1,4 +1,4 @@
-import { validateHelpDefinition } from "../../../../src/commands/validate/help/definition.mjs";
+import validateHelpDefinition from "../../../../src/commands/validate/help/definition.mjs";
 import { helpDefinition as definition } from "../../../../test-fixtures/discord-configuration.mjs";
 
 test("accepts the maintained localized help command", () => {

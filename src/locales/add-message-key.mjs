@@ -1,8 +1,8 @@
 import { join } from "node:path";
-import { supportedLocales } from "./supported-locales.mjs";
-import { validateLocaleCatalogShapes } from "./validate/catalog/shapes.mjs";
+import supportedLocales from "./supported-locales.mjs";
+import validateLocaleCatalogShapes from "./validate/catalog/shapes.mjs";
 
-export function addMessageKey(localeDirectory, key, message, fileSystem) {
+function addMessageKey(localeDirectory, key, message, fileSystem) {
   if (typeof key !== "string" || !key.trim())
     throw new TypeError("key must be a non-empty string.");
   if (typeof message !== "string" || !message.trim())
@@ -29,3 +29,5 @@ export function addMessageKey(localeDirectory, key, message, fileSystem) {
   }
   return updates.length;
 }
+
+export default addMessageKey;

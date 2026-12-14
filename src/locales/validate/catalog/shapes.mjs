@@ -1,7 +1,9 @@
-import { isStringCatalog } from "./shape.mjs";
+import isStringCatalog from "./shape.mjs";
 
-export function validateLocaleCatalogShapes(catalogs) {
+function validateLocaleCatalogShapes(catalogs) {
   return catalogs.flatMap(({ file, values }) =>
     isStringCatalog(values) ? [] : [`invalid locale catalog: ${file}`],
   );
 }
+
+export default validateLocaleCatalogShapes;

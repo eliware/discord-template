@@ -1,4 +1,4 @@
-import { supportedLocales } from "../../src/locales/supported-locales.mjs";
+import supportedLocales from "../../src/locales/supported-locales.mjs";
 
 test("declares unique locale identifiers", () => {
   expect(supportedLocales).toHaveLength(32);

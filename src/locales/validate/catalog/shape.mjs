@@ -1,4 +1,4 @@
-export function isStringCatalog(values) {
+function isStringCatalog(values) {
   return (
     values !== null &&
     typeof values === "object" &&
@@ -6,3 +6,5 @@ export function isStringCatalog(values) {
     Object.values(values).every((value) => typeof value === "string")
   );
 }
+
+export default isStringCatalog;

@@ -1,6 +1,6 @@
-export const requiredDiscordEvents = ["clientReady", "interactionCreate"];
+const requiredDiscordEvents = ["clientReady", "interactionCreate"];
 
-export function validateEventInventory(directory, { readDirectory, sourceDirectory }) {
+function validateEventInventory(directory, { readDirectory, sourceDirectory }) {
   const names = readDirectory(directory)
     .filter((file) => file.endsWith(".mjs"))
     .map((file) => file.slice(0, -4));
@@ -25,3 +25,5 @@ export function validateEventInventory(directory, { readDirectory, sourceDirecto
   }
   return errors;
 }
+
+export default validateEventInventory;

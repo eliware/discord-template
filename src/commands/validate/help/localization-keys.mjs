@@ -1,6 +1,6 @@
-import { supportedLocales } from "../../../locales/supported-locales.mjs";
+import supportedLocales from "../../../locales/supported-locales.mjs";
 
-export function validateSupportedHelpLocalizationKeys(definition) {
+function validateSupportedHelpLocalizationKeys(definition) {
   const errors = [];
   for (const field of ["name_localizations", "description_localizations"]) {
     for (const locale of Object.keys(definition?.[field] ?? {})) {
@@ -10,3 +10,5 @@ export function validateSupportedHelpLocalizationKeys(definition) {
   }
   return errors;
 }
+
+export default validateSupportedHelpLocalizationKeys;

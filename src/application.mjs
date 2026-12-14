@@ -1,4 +1,4 @@
-export async function startDiscordApplication({
+async function startDiscordApplication({
   createClient,
   createHealthServer,
   log,
@@ -81,3 +81,5 @@ export async function startDiscordApplication({
     throw error;
   }
 }
+
+export default startDiscordApplication;

@@ -1,7 +1,7 @@
-version: "15.1"
+version: "19.0"
 description: Repository-specific Discord application and HTTP health endpoint requirements.
 directives:
-  - id: E-1030.0
+  - id: E-4000.0
     dos:
       - Keep root commands/ and events/ as discovery adapters for @eliware/discord.
       - Keep command and event code in src/ with matching tests/ files.

@@ -1,20 +1,30 @@
 # Dependencies
 node_modules/
+**/node_modules/
 
 # Version control state
 .git/
+**/.git/
 
 # Test coverage
 coverage/
+**/coverage/
 .nyc_output/
 
 # Build output
 build/
+**/build/
 dist/
+**/dist/
 
 # Generated artifacts and caches
 artifacts/
+**/artifacts/
 .cache/
+generated/
+**/generated/
+test-results/
+**/test-results/
 
 # Runtime data
 logs/
@@ -23,6 +33,9 @@ logs/
 *.seed
 
 # Environment secrets
+.env*
+!.env.example
+!**/.env.example
 
 # Machine-specific files
 .vscode/
@@ -32,7 +45,3 @@ Thumbs.db
 
 # Local agent state
 .agentx*
-generated/
-test-results/
-.env*
-!.env*.example

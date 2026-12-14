@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { validateLocalizedHelpFields } from "../../../../src/commands/validate/help/localized-fields.mjs";
+import validateLocalizedHelpFields from "../../../../src/commands/validate/help/localized-fields.mjs";
 import { helpDefinition as definition } from "../../../../test-fixtures/discord-configuration.mjs";
 
 test("reports missing or invalid localized values", () => {

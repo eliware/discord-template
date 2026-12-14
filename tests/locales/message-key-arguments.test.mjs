@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { parseMessageKeyArguments } from "../../src/locales/message-key-arguments.mjs";
+import parseMessageKeyArguments from "../../src/locales/message-key-arguments.mjs";
 
 test("parses a key and joins the message words", () => {
   expect(parseMessageKeyArguments(["welcome", "Welcome", "to", "the", "app"])).toEqual({

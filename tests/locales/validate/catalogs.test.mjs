@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { validateLocaleCatalogs } from "../../../src/locales/validate/catalogs.mjs";
+import validateLocaleCatalogs from "../../../src/locales/validate/catalogs.mjs";
 
 test("combines catalog shape and English catalog errors", () => {
   const errors = validateLocaleCatalogs([

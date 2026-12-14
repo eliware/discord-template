@@ -1,4 +1,4 @@
-import { validateDiscordConfiguration } from "../src/configuration.mjs";
+import validateDiscordConfiguration from "../src/configuration.mjs";
 import { createDiscordConfigurationFileSystem } from "../test-fixtures/discord-configuration.mjs";
 
 const environment = {

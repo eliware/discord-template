@@ -1,6 +1,6 @@
 import { join } from "node:path";
 import { expect, test } from "@jest/globals";
-import { loadLocaleCatalogs } from "../../src/locales/load-locale-catalogs.mjs";
+import loadLocaleCatalogs from "../../src/locales/load-locale-catalogs.mjs";
 import { createFileReader } from "../../test-fixtures/filesystem/file-reader.mjs";
 
 test("loads parsed catalogs and reports invalid JSON files", () => {

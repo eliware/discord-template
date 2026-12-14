@@ -1,6 +1,6 @@
 import { join } from "node:path";
 
-export function loadLocaleCatalogs(directory, files, fileSystem) {
+function loadLocaleCatalogs(directory, files, fileSystem) {
   const catalogs = [];
   const errors = [];
   for (const file of files) {
@@ -17,3 +17,5 @@ export function loadLocaleCatalogs(directory, files, fileSystem) {
   }
   return { catalogs, errors };
 }
+
+export default loadLocaleCatalogs;

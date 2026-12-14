@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { validateEventInventory } from "../../../src/rules/events/validate-inventory.mjs";
+import validateEventInventory from "../../../src/rules/events/validate-inventory.mjs";
 
 function readDirectory(directory) {
   return {

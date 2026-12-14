@@ -1,14 +1,15 @@
 {
   "name": "@eliware/discord-template",
-  "version": "15.1.0",
+  "version": "19.0.0",
   "type": "module",
-  "description": "A modern Discord app built with Node.js, based on the eliware/discord foundation.",
+  "description": "Discord application template built on Eliware's Discord framework, with a help command, localization, and health endpoints.",
   "keywords": [
-    "discord-template",
     "discord",
-    "discord-bot",
-    "discord-app",
-    "nodejs"
+    "discord-template",
+    "health-checks",
+    "localization",
+    "nodejs",
+    "slash-commands"
   ],
   "private": true,
   "main": "./bin/discord-template.mjs",
@@ -28,13 +29,13 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^15.0.1",
-    "@eliware/discord": "^15.0.2",
-    "discord.js": "^14.28.0",
-    "dotenv": "^18.0.9"
+    "@eliware/common": "^19.0.0",
+    "@eliware/discord": "^19.0.0",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "@eliware/test": "^15.1.0"
+    "@eliware/test": "^19.0.0"
   },
   "jest": {
     "testEnvironment": "node",
@@ -83,7 +84,7 @@
     "url": "https://github.com/eliware/discord-template/issues"
   },
   "eliware": {
-    "id": "E-1030",
+    "id": "E-4000",
     "apply": [
       "general",
       "application",

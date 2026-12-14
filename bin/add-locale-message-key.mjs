@@ -2,8 +2,8 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { addMessageKey } from "../src/locales/add-message-key.mjs";
-import { parseMessageKeyArguments } from "../src/locales/message-key-arguments.mjs";
+import addMessageKey from "../src/locales/add-message-key.mjs";
+import parseMessageKeyArguments from "../src/locales/message-key-arguments.mjs";
 
 const { key, message } = parseMessageKeyArguments(process.argv.slice(2));
 

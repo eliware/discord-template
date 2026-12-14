@@ -1,8 +1,8 @@
-import { supportedLocales } from "../../../locales/supported-locales.mjs";
-import { isValidCommandDescription } from "../command/description.mjs";
-import { isValidLocalizedCommandName } from "../command/localized-name.mjs";
+import supportedLocales from "../../../locales/supported-locales.mjs";
+import isValidCommandDescription from "../command/description.mjs";
+import isValidLocalizedCommandName from "../command/localized-name.mjs";
 
-export function validateLocalizedHelpFields(definition) {
+function validateLocalizedHelpFields(definition) {
   const errors = [];
   for (const locale of supportedLocales) {
     if (!isValidLocalizedCommandName(definition?.name_localizations?.[locale]))
@@ -12,3 +12,5 @@ export function validateLocalizedHelpFields(definition) {
   }
   return errors;
 }
+
+export default validateLocalizedHelpFields;

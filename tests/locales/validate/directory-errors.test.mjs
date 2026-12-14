@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { validateLocaleDirectoryErrors } from "../../../src/locales/validate/directory-errors.mjs";
+import validateLocaleDirectoryErrors from "../../../src/locales/validate/directory-errors.mjs";
 
 test("aggregates inventory, loading, and catalog validation errors", () => {
   const files = ["en-US.json", "fr.json", "xx.json", "bad.json"];

@@ -1,4 +1,4 @@
-export const supportedLocales = [
+const supportedLocales = [
   "bg",
   "cs",
   "da",
@@ -32,3 +32,5 @@ export const supportedLocales = [
   "zh-CN",
   "zh-TW",
 ];
+
+export default supportedLocales;

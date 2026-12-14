@@ -1,4 +1,4 @@
-import { createLocalizedMessage } from "../interactions/create-localized-message.mjs";
+import createLocalizedMessage from "../interactions/create-localized-message.mjs";
 
 export default async function ({ client, log, msg, commandHandlers, ...contextData }, interaction) {
   if (!interaction.isChatInputCommand()) return;

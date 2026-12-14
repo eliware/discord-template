@@ -1,8 +1,8 @@
-import { validateDiscordCredentials } from "./configuration/credentials.mjs";
-import { validateHelpConfiguration } from "./commands/validate/configuration.mjs";
-import { validateLocaleConfiguration } from "./locales/configuration.mjs";
+import validateDiscordCredentials from "./configuration/credentials.mjs";
+import validateHelpConfiguration from "./commands/validate/configuration.mjs";
+import validateLocaleConfiguration from "./locales/configuration.mjs";
 
-export function validateDiscordConfiguration(rootDirectory, environment = process.env, fileSystem) {
+function validateDiscordConfiguration(rootDirectory, environment = process.env, fileSystem) {
   const errors = validateDiscordCredentials(environment);
   errors.push(
     ...validateHelpConfiguration(rootDirectory, fileSystem),
@@ -10,3 +10,5 @@ export function validateDiscordConfiguration(rootDirectory, environment = proces
   );
   if (errors.length) throw new Error(errors.join("\n"));
 }
+
+export default validateDiscordConfiguration;

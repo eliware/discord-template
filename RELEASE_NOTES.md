@@ -1,6 +1,6 @@
 # Release Notes
 
-## 15.1.0 — 2026-11-01
+## 19.0.0 — 2026-12-14
 
 ### Added
 
@@ -11,9 +11,8 @@
 
 ### Changed
 
-- Update `@eliware/discord`, `@eliware/test`, and `discord.js` to their latest compatible releases.
-- Refresh the dependency lockfile and set the package version to 15.1.0.
-- Keep only root guidance that shared conventions require.
+- Update package metadata and Eliware dependencies for v19.0.0.
+- Use one default export in each application implementation module.
 
 ## 15.0.1 — 2026-10-26
 

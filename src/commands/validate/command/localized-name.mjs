@@ -1,5 +1,7 @@
-import { isValidCommandName } from "./name.mjs";
+import isValidCommandName from "./name.mjs";
 
-export function isValidLocalizedCommandName(name) {
+function isValidLocalizedCommandName(name) {
   return isValidCommandName(name);
 }
+
+export default isValidLocalizedCommandName;

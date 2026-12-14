@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { validateLocaleKeys } from "../../../src/locales/validate/keys.mjs";
+import validateLocaleKeys from "../../../src/locales/validate/keys.mjs";
 
 test("reports missing and extra translation keys", () => {
   expect(

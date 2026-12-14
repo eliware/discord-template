@@ -1,5 +1,5 @@
 import { expect, test } from "@jest/globals";
-import { validateHelpLocalizations } from "../../../../src/commands/validate/help/localizations.mjs";
+import validateHelpLocalizations from "../../../../src/commands/validate/help/localizations.mjs";
 import { helpDefinition as definition } from "../../../../test-fixtures/discord-configuration.mjs";
 
 test("reports unsupported localization keys", () => {
