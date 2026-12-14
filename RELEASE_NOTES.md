@@ -11,8 +11,9 @@
 
 ### Changed
 
-- Update package metadata and Eliware dependencies for v19.0.0.
-- Use one default export in each application implementation module.
+- Set the package version to 19.0.0 and update its description and keywords.
+- Update `@eliware/common`, `@eliware/discord`, and `@eliware/test` to version 19.0.0.
+- Update `discord.js` to 14.28.1 and `dotenv` to 18.0.10.
 
 ## 15.0.1 — 2026-10-26
 
