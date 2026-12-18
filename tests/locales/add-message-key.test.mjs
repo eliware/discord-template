@@ -96,3 +96,17 @@ test.each(["[]", '{"about":42}', '{"help":42}', "null", '"text"'])(
     expect(catalogs["fr.json"]).toBe(invalidCatalog);
   },
 );
+
+test("writes special object keys as catalog entries", () => {
+  const catalogs = { "en-US.json": '{"help":"Help"}', "fr.json": '{"help":"Aide"}' };
+  const fileSystem = createFileSystem(catalogs);
+
+  expect(addMessageKey("/locales", "__proto__", "About", fileSystem)).toBe(2);
+  expect(
+    Object.getOwnPropertyDescriptor(JSON.parse(catalogs["en-US.json"]), "__proto__").value,
+  ).toBe("About");
+  expect(Object.getOwnPropertyDescriptor(JSON.parse(catalogs["fr.json"]), "__proto__").value).toBe(
+    "[TRANSLATE: About]",
+  );
+  expect(addMessageKey("/locales", "__proto__", "Other", fileSystem)).toBe(0);
+});

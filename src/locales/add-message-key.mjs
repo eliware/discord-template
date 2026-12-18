@@ -21,10 +21,15 @@ function addMessageKey(localeDirectory, key, message, fileSystem) {
   if (validationErrors.length) throw new TypeError(validationErrors.join("\n"));
 
   const updates = catalogs.filter(({ catalog }) => {
-    return typeof catalog[key] !== "string" || !catalog[key].trim();
+    return !Object.hasOwn(catalog, key) || typeof catalog[key] !== "string" || !catalog[key].trim();
   });
   for (const { file, catalog } of updates) {
-    catalog[key] = file === "en-US.json" ? message : `[TRANSLATE: ${message}]`;
+    Object.defineProperty(catalog, key, {
+      value: file === "en-US.json" ? message : `[TRANSLATE: ${message}]`,
+      enumerable: true,
+      configurable: true,
+      writable: true,
+    });
     fileSystem.writeFileSync(join(localeDirectory, file), `${JSON.stringify(catalog, null, 2)}\n`);
   }
   return updates.length;
