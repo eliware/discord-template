@@ -1,6 +1,6 @@
 {
   "name": "@eliware/discord-template",
-  "version": "19.0.0",
+  "version": "20.1.0",
   "type": "module",
   "description": "Discord application template built on Eliware's Discord framework, with a help command, localization, and health endpoints.",
   "keywords": [
@@ -29,13 +29,13 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^19.0.0",
-    "@eliware/discord": "^19.0.0",
+    "@eliware/common": "^20.1.0",
+    "@eliware/discord": "^20.1.0",
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "@eliware/test": "^19.0.0"
+    "@eliware/test": "^20.1.0"
   },
   "jest": {
     "testEnvironment": "node",
@@ -91,5 +91,11 @@
       "discord",
       "ghcr-published"
     ]
+  },
+  "overrides": {
+    "@eliware/test": {
+      "glob": "14.0.9",
+      "minimatch": "^11.0.13"
+    }
   }
 }

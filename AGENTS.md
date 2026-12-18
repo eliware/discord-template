@@ -49,7 +49,7 @@ Keep command and event logic in src/. Keep root commands/ and events/ as discove
 
 Image: ghcr.io/eliware/discord-template
 
-Pull command: docker pull ghcr.io/eliware/discord-template:v19.0.0
+Pull command: docker pull ghcr.io/eliware/discord-template:v20.1.0
 
 Supported tags: vMAJOR.MINOR.PATCH
 
