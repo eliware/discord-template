@@ -20,10 +20,6 @@
 - Stop HTTP before Discord for signals and calls to `client.shutdown()`.
 - Expose port 1030 in the container image and document health checks, configuration, and container startup.
 
-### Fixed
-
-- Preserve special object keys when the locale command adds messages.
-
 ### Changed
 
 - Set the package version to 19.0.0 and update its description and keywords.
@@ -31,10 +27,6 @@
 - Update `discord.js` to 14.28.1 and `dotenv` to 18.0.10.
 
 ## 15.0.1 — 2026-10-26
-
-### Fixed
-
-- Preserve special object keys when the locale command adds messages.
 
 ### Changed
 
@@ -56,10 +48,6 @@
 - Document Discord setup, bot access, startup, shutdown, locale updates, container use, and troubleshooting.
 - Document image visibility, pull access, test targets, and server permission requirements as setup values.
 
-### Fixed
-
-- Preserve special object keys when the locale command adds messages.
-
 ### Changed
 
 - Set the template package version to 15.0.0 and the local directive version to 15.0.
@@ -80,10 +68,6 @@
 
 ## 12.0.0 — 2026-10-12
 
-### Fixed
-
-- Preserve special object keys when the locale command adds messages.
-
 ### Changed
 
 - Align package metadata, documentation, and validation with v12 conventions.
@@ -92,10 +76,6 @@
 - Keep tests disconnected from Discord.
 
 ## 11.0.0 — 2026-10-03
-
-### Fixed
-
-- Preserve special object keys when the locale command adds messages.
 
 ### Changed
 
