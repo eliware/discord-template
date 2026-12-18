@@ -4,6 +4,7 @@
 
 ### Changed
 
+- Use the CentOS Stream 10 Node.js 26 base image for the container.
 - Update `@eliware/common`, `@eliware/discord`, and `@eliware/test` to 20.1.0.
 
 ## 19.0.0 — 2026-12-14

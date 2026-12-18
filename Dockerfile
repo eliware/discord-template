@@ -1,15 +1,17 @@
-FROM node:26-bookworm-slim
+FROM ghcr.io/eliware/centos10-node26:latest
 
+USER root
 WORKDIR /opt/discord-template
-COPY package.json package-lock.json ./
+RUN chown 10001:10001 .
+USER 10001:10001
+
+COPY --chown=10001:10001 package.json package-lock.json ./
 RUN npm ci --omit=dev && npm cache clean --force
-COPY --chown=node:node bin/discord-template.mjs ./bin/discord-template.mjs
-COPY --chown=node:node commands ./commands
-COPY --chown=node:node events ./events
-COPY --chown=node:node locales ./locales
-COPY --chown=node:node src ./src
+COPY --chown=10001:10001 bin/discord-template.mjs ./bin/discord-template.mjs
+COPY --chown=10001:10001 commands ./commands
+COPY --chown=10001:10001 events ./events
+COPY --chown=10001:10001 locales ./locales
+COPY --chown=10001:10001 src ./src
 
 EXPOSE 1030
-
-USER node
 CMD ["node", "bin/discord-template.mjs"]

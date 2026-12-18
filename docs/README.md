@@ -125,7 +125,7 @@ The app uses the same repeatable shutdown path when code calls `client.shutdown(
 
 Build a local image with `docker build -t discord-template .`.
 Run the image with `docker run --env-file .env -p 127.0.0.1:1030:1030 discord-template`.
-The Dockerfile runs the app as the unprivileged `node` user.
+The image uses the CentOS Stream 10 Node.js 26 base. The app runs as the unprivileged `node` user (UID and GID 10001).
 Pass credentials through an approved runtime secret store.
 Do not copy `.env` into the image.
 
