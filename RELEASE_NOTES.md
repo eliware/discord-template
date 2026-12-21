@@ -1,10 +1,10 @@
 # Release Notes
 
-## 21.0.0 — 2026-12-14
+## 24.0.0 — 2026-12-14
 
 ### Changed
 
-- Update the shared Eliware packages to 21.0.0.
+- Update the shared Eliware packages to 24.0.0.
 
 ## 20.1.0 — 2026-12-14
 
