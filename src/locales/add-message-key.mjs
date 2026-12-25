@@ -41,7 +41,7 @@ function addMessageKey(localeDirectory, key, message, fileSystem) {
   });
   for (const { file, catalog } of updates) {
     Object.defineProperty(catalog, key, {
-      value: file === "en-US.json" ? message : `[TRANSLATE: ${message}]`,
+      value: file === "en-US.json" ? message : translationMarker,
       enumerable: true,
       configurable: true,
       writable: true,

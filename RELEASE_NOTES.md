@@ -9,6 +9,7 @@
 - Remove the development Knit deployment and enable notification-only push and version-tag workflows.
 - Refresh stale locale markers when English message text changes.
 - Close the health server when health startup fails.
+- Use `node.js` as the runtime keyword.
 
 ## 24.0.0 — 2026-12-14
 

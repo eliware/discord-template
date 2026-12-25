@@ -8,7 +8,7 @@
     "discord-template",
     "health-checks",
     "localization",
-    "nodejs",
+    "node.js",
     "slash-commands"
   ],
   "private": true,
