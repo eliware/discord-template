@@ -79,6 +79,18 @@ test("does not start services when configuration validation fails", async () => 
   expect(dependencies.registerHandlers).not.toHaveBeenCalled();
 });
 
+test("closes the health server when health startup fails", async () => {
+  const error = new Error("Health startup failed");
+  const { dependencies, healthServer } = createDependencies();
+  healthServer.start.mockRejectedValue(error);
+
+  await expect(startDiscordApplication(dependencies)).rejects.toBe(error);
+  expect(healthServer.setReady).toHaveBeenCalledWith(false);
+  expect(healthServer.close).toHaveBeenCalledTimes(1);
+  expect(dependencies.registerSignals).not.toHaveBeenCalled();
+  expect(dependencies.createClient).not.toHaveBeenCalled();
+});
+
 test("closes the HTTP server when Discord startup fails", async () => {
   const { dependencies, healthServer, order } = createDependencies({
     createClient: jest.fn(async () => {

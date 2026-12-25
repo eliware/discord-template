@@ -7,6 +7,8 @@
 - Update `@eliware/common`, `@eliware/discord`, and `@eliware/test` to 26.0.0.
 - Use lowercase eliware project names in reader-facing prose.
 - Remove the development Knit deployment and enable notification-only push and version-tag workflows.
+- Refresh stale locale markers when English message text changes.
+- Close the health server when health startup fails.
 
 ## 24.0.0 — 2026-12-14
 

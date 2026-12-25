@@ -2,6 +2,10 @@ import { join } from "node:path";
 import supportedLocales from "./supported-locales.mjs";
 import validateLocaleCatalogShapes from "./validate/catalog/shapes.mjs";
 
+function isTranslationMarker(value) {
+  return value.startsWith("[TRANSLATE: ") && value.endsWith("]");
+}
+
 function addMessageKey(localeDirectory, key, message, fileSystem) {
   if (typeof key !== "string" || !key.trim())
     throw new TypeError("key must be a non-empty string.");
@@ -20,8 +24,20 @@ function addMessageKey(localeDirectory, key, message, fileSystem) {
   );
   if (validationErrors.length) throw new TypeError(validationErrors.join("\n"));
 
-  const updates = catalogs.filter(({ catalog }) => {
-    return !Object.hasOwn(catalog, key) || typeof catalog[key] !== "string" || !catalog[key].trim();
+  const englishCatalog = catalogs.find(({ file }) => file === "en-US.json")?.catalog;
+  const englishMessage =
+    typeof englishCatalog?.[key] === "string" && englishCatalog[key].trim()
+      ? englishCatalog[key]
+      : message;
+  const translationMarker = `[TRANSLATE: ${englishMessage}]`;
+  const updates = catalogs.filter(({ file, catalog }) => {
+    if (!Object.hasOwn(catalog, key) || typeof catalog[key] !== "string" || !catalog[key].trim())
+      return true;
+    return (
+      file !== "en-US.json" &&
+      isTranslationMarker(catalog[key]) &&
+      catalog[key] !== translationMarker
+    );
   });
   for (const { file, catalog } of updates) {
     Object.defineProperty(catalog, key, {

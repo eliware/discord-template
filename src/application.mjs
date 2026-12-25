@@ -11,7 +11,20 @@ async function startDiscordApplication({
   validateConfiguration();
   registerHandlers({ log });
   const healthServer = createHealthServer();
-  await healthServer.start();
+  const shutdownHealthServer = async () => {
+    try {
+      healthServer.setReady(false);
+      await healthServer.close();
+    } catch (error) {
+      log.warn("Health server shutdown failed", { error: error?.message || String(error) });
+    }
+  };
+  try {
+    await healthServer.start();
+  } catch (error) {
+    await shutdownHealthServer();
+    throw error;
+  }
 
   let client;
   let discordShutdown;
@@ -22,14 +35,6 @@ async function startDiscordApplication({
   const startupComplete = new Promise((resolve) => {
     finishStartup = resolve;
   });
-  const shutdownHealthServer = async () => {
-    try {
-      healthServer.setReady(false);
-      await healthServer.close();
-    } catch (error) {
-      log.warn("Health server shutdown failed", { error: error?.message || String(error) });
-    }
-  };
   const shutdownDiscord = async () => {
     try {
       await discordShutdown();

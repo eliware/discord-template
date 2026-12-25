@@ -57,6 +57,21 @@ test("replaces an empty value and adds a missing translation", () => {
   });
 });
 
+test("refreshes stale markers and preserves current markers and translations", () => {
+  const catalogs = {
+    "en-US.json": '{"about":"About us"}',
+    "fr.json": '{"about":"[TRANSLATE: About]"}',
+    "de.json": '{"about":"[TRANSLATE: About us]"}',
+    "es.json": '{"about":"Acerca de"}',
+  };
+  const fileSystem = createFileSystem(catalogs);
+
+  expect(addMessageKey("/locales", "about", "About us", fileSystem)).toBe(1);
+  expect(JSON.parse(catalogs["fr.json"]).about).toBe("[TRANSLATE: About us]");
+  expect(JSON.parse(catalogs["de.json"]).about).toBe("[TRANSLATE: About us]");
+  expect(JSON.parse(catalogs["es.json"]).about).toBe("Acerca de");
+});
+
 test("rejects an empty key or message", () => {
   const fileSystem = createFileSystem({});
   expect(() => addMessageKey("/locales", " ", "Text", fileSystem)).toThrow(

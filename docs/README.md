@@ -94,6 +94,8 @@ It adds the English message to `en-US.json` when the requested value is missing 
 For other locales, it adds `[TRANSLATE: Welcome]` when the requested value is missing or empty.
 
 Replace each marker with a translation after the command runs.
+When English text changes, update its `en-US.json` value and rerun the command with the new message.
+The command refreshes stale markers and preserves current markers and translations.
 Run `npm test` after you change locale data.
 
 ## Intents and permissions
@@ -115,8 +117,11 @@ Set `DISCORD_TEST_SERVER_AUTHORIZED=true` only after the owner gives permission.
 npm start
 ```
 
-The command validates credentials, the test server ID, permission confirmation, and app files before it connects.
-The app cannot verify the selected bot or server. Use only a test bot and a test server.
+The command checks that credentials exist, validates the test server ID and permission confirmation, and checks app files before it makes Discord requests.
+Discord verifies the application ID and bot token when the app registers commands.
+The app cannot verify which bot or server you selected.
+Use only a test bot and a test server.
+
 The app root comes from the entry point path, so direct Node.js startup can use any working directory.
 On `SIGINT` or `SIGTERM`, the app closes the HTTP server before it shuts down Discord.
 The app uses the same repeatable shutdown path when code calls `client.shutdown()`.
