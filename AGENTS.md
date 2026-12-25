@@ -2,7 +2,7 @@
 
 ## Project
 
-Eliware owns this Discord application template. See README.md for its purpose and scope.
+eliware owns this Discord application template. See README.md for its purpose and scope.
 
 ## Scope and boundaries
 
@@ -49,7 +49,7 @@ Keep command and event logic in src/. Keep root commands/ and events/ as discove
 
 Image: ghcr.io/eliware/discord-template
 
-Pull command: docker pull ghcr.io/eliware/discord-template:v24.0.0
+Pull command: docker pull ghcr.io/eliware/discord-template:v26.0.0
 
 Supported tags: vMAJOR.MINOR.PATCH
 

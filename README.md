@@ -2,7 +2,7 @@
 
 ## @eliware/discord-template [![License](https://img.shields.io/github/license/eliware/discord-template)](https://github.com/eliware/discord-template/blob/main/LICENSE) [![CI](https://github.com/eliware/discord-template/actions/workflows/ci.yaml/badge.svg)](https://github.com/eliware/discord-template/actions/workflows/ci.yaml)
 
-Discord application template built on Eliware's Discord framework, with a help command, localization, and health endpoints.
+Discord application template built on eliware's Discord framework, with a help command, localization, and health endpoints.
 
 ## Table of Contents
 
@@ -24,7 +24,7 @@ Discord application template built on Eliware's Discord framework, with a help c
 
 ## Features
 
-Eliware owns this template. It runs a Discord app and provides HTTP health and readiness endpoints.
+eliware owns this template. It runs a Discord app and provides HTTP health and readiness endpoints.
 
 ## Requirements
 

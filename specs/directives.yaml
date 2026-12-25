@@ -1,4 +1,4 @@
-version: "24.0"
+version: "26.0"
 description: Repository-specific Discord application and HTTP health endpoint requirements.
 directives:
   - id: E-4000.0

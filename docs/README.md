@@ -133,7 +133,7 @@ Do not copy `.env` into the image.
 > Image visibility: [public or private before publication].
 > Accounts with pull access: [list users and teams, or state that anyone can pull a public image].
 >
-> Eliware owns the Dockerfile and repository files used as image build inputs.
+> eliware owns the Dockerfile and repository files used as image build inputs.
 > The workflow leaves `platforms` unset and builds for the `ubuntu-latest` runner architecture.
 > The workflow uses `GITHUB_TOKEN` with `packages: write` to publish. This does not set image visibility or pull access.
 > Replace these placeholders after you create a Discord application repository.

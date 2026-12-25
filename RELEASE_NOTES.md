@@ -1,10 +1,18 @@
 # Release Notes
 
+## 26.0.0 — 2026-12-25
+
+### Changed
+
+- Update `@eliware/common`, `@eliware/discord`, and `@eliware/test` to 26.0.0.
+- Use lowercase eliware project names in reader-facing prose.
+- Remove the development Knit deployment and enable notification-only push and version-tag workflows.
+
 ## 24.0.0 — 2026-12-14
 
 ### Changed
 
-- Update the shared Eliware packages to 24.0.0.
+- Update the shared eliware packages to 24.0.0.
 
 ## 20.1.0 — 2026-12-14
 

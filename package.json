@@ -1,8 +1,8 @@
 {
   "name": "@eliware/discord-template",
-  "version": "24.0.0",
+  "version": "26.0.0",
   "type": "module",
-  "description": "Discord application template built on Eliware's Discord framework, with a help command, localization, and health endpoints.",
+  "description": "Discord application template built on eliware's Discord framework, with a help command, localization, and health endpoints.",
   "keywords": [
     "discord",
     "discord-template",
@@ -29,13 +29,13 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@eliware/common": "^24.0.0",
-    "@eliware/discord": "^24.0.0",
-    "discord.js": "^14.28.1",
+    "@eliware/common": "^26.0.0",
+    "@eliware/discord": "^26.0.0",
+    "discord.js": "^14.29.0",
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "@eliware/test": "^24.0.0"
+    "@eliware/test": "^26.0.0"
   },
   "jest": {
     "testEnvironment": "node",
